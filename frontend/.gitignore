@@ -1,0 +1,26 @@
+
+venv/
+__pycache__/
+.env
+*.db
+*.sqlite
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+# Secrets
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads
+uploads/*
+!uploads/.gitkeep

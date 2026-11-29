@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPilot AI | Student Growth Ecosystem</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2>✦ CareerPilot AI</h2>
+        <nav>
+            <a href="#dashboard">▦ Dashboard</a>
+            <a href="#profile">◉ My Profile</a>
+            <a href="#skills">✧ My Skills</a>
+            <a href="#analysis">◎ Career Intelligence</a>
+            <a href="#roadmap">▤ Learning Roadmap</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <section class="panel" id="dashboard">
+            <p class="eyebrow">YOUR GROWTH JOURNEY</p>
+            <h1>Welcome to CareerPilot AI</h1>
+            <p>Your personal AI-powered student growth ecosystem.</p>
+
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>Profile</h3>
+                    <p id="profileStatus">Not completed</p>
+                </div>
+                <div class="card">
+                    <h3>Career Analysis</h3>
+                    <p id="analysisStatus">Pending</p>
+                </div>
+                <div class="card">
+                    <h3>Learning Roadmap</h3>
+                    <p id="roadmapStatus">Pending</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel" id="profile">
+            <p class="eyebrow">STEP 01</p>
+            <h2>My Student Profile</h2>
+            <p>Build your academic and career profile.</p>
+
+            <form id="profileForm">
+                <label>Name</label>
+                <input id="name" required placeholder="Your name">
+
+                <label>Email</label>
+                <input id="email" type="email" placeholder="Email">
+
+                <label>College</label>
+                <input id="college" placeholder="College name">
+
+                <label>Degree</label>
+                <input id="degree" placeholder="B.Tech">
+
+                <label>Branch</label>
+                <input id="branch" placeholder="CSE">
+
+                <label>Semester</label>
+                <input id="semester" type="number" min="1" max="12">
+
+                <label>CGPA</label>
+                <input id="cgpa" type="number" min="0" max="10" step="0.01">
+
+                <label>Career Goal</label>
+                <input id="career_goal" placeholder="Software Engineer">
+
+                <label>Interests</label>
+                <textarea id="interests" placeholder="Your interests"></textarea>
+
+                <label>Current Skills</label>
+                <textarea id="skills" placeholder="Java, Python, SQL"></textarea>
+
+                <label>Learning Style</label>
+                <input id="learning_style" placeholder="Practical, Visual, Reading">
+
+                <button type="submit" id="submitBtn">
+                    Save Profile & Generate AI Analysis →
+                </button>
+            </form>
+        </section>
+
+        <section class="panel" id="skills">
+            <p class="eyebrow">STEP 02</p>
+            <h2>My Skills</h2>
+            <p>Track your technical skill development.</p>
+
+            <form id="skillForm">
+                <label>Skill Name</label>
+                <input id="skillName" required placeholder="Java">
+
+                <label>Current Level</label>
+                <select id="skillLevel">
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+
+                <label>Progress (%)</label>
+                <input id="skillProgress" type="number" min="0" max="100" value="0">
+
+                <button type="submit">Add Skill</button>
+            </form>
+
+            <p id="skillMessage"></p>
+            <div id="skillsList"></div>
+        </section>
+
+        <section class="panel" id="analysis">
+            <p class="eyebrow">STEP 03</p>
+            <h2>Career Intelligence</h2>
+            <p>Your personalized career assessment.</p>
+
+            <div id="loading" class="hidden">Analyzing your profile...</div>
+
+            <div id="result">
+                <div class="empty-state">
+                    <h3>Your career report will appear here</h3>
+                    <p>Save your profile to generate recommendations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel" id="roadmap">
+            <p class="eyebrow">STEP 04</p>
+            <h2>Your Adaptive Learning Roadmap</h2>
+            <p>A structured plan to move closer to your career goal.</p>
+
+            <div class="roadmap-overview">
+                <div>
+                    <p>OVERALL COMPLETION</p>
+                    <h2 id="roadmapProgress">0%</h2>
+                </div>
+                <div>
+                    <p id="roadmapTaskCount">0 of 0 tasks completed</p>
+                    <div class="roadmap-progress-track">
+                        <div id="roadmapProgressFill" class="roadmap-progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="roadmapMessage"></div>
+
+            <div id="roadmapTasks">
+                <div class="empty-state">
+                    <h3>Your roadmap will appear here</h3>
+                    <p>Your learning plan will load automatically.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>CareerPilot AI · Your Growth, Your Future.</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
